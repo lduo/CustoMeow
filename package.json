@@ -1,0 +1,6 @@
+{
+  "name": "customeow-docs",
+  "private": true,
+  "scripts": {"dev": "mint dev --port 3001", "check": "mint broken-links"},
+  "devDependencies": {"mintlify": "4.2.740"}
+}

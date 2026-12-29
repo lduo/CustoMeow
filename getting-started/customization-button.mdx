@@ -1,0 +1,145 @@
+---
+title: "Add the CustoMeow button to your product page"
+sidebarTitle: "Add the CustoMeow button"
+description: "Replace the buy buttons in Shopify, SHOPLINE, or Shoplazza so shoppers can personalize selected products and add regular items directly to the cart."
+icon: "mouse-pointer-click"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+Follow these steps if you’ve installed CustoMeow and want to add a button block when you [connect your store](/getting-started/connect-store). To keep your theme’s existing buttons, choose **Assign button element** and skip this guide.
+
+## Check your template first
+
+<Warning>
+You can only add the block to the **default product template** in your active theme. Changes affect every product that uses this template. Note the position and visibility of the original buy buttons. If your platform lets you duplicate the theme, make a copy and preview it to confirm the original buttons are still there.
+</Warning>
+
+If some products need to keep the original buy buttons, [assign them to a separate template](/getting-started/connect-store) first. Then return to your active theme and select your platform below.
+
+## Add and preview the button
+
+<Tabs>
+<Tab title="Shopify">
+<Steps>
+<Step title="Open the default product template">
+
+In Shopify, go to **Online Store** → **Themes** and open the editor for your active theme. In the page selector at the top, choose **Products** → **Default product**.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/1aq6Y0MGxMigBD5e4itxBsM5RiA.png?width=1600&height=1025" alt="Default product template in the Shopify page selector" />
+</Frame>
+
+</Step>
+<Step title="Add the CustoMeow block">
+
+In **Product information**, add a block above **Buy buttons**. Select **Apps** → **CustoMeow Buttons**.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/gMfJTS0oh23TTW3i4xMvUxPHrrk.png?width=1600&height=1025" alt="CustoMeow Buttons in the Shopify Apps list" />
+</Frame>
+
+</Step>
+<Step title="Hide the original buy buttons and save">
+
+Check that the new button appears in the preview. Click the eye icon next to **Buy buttons** to hide the original block. Check for duplicate buttons, then click **Save**.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/lnxqg9vYyALZQDecFhCeXnUeWEs.png?width=1600&height=1025" alt="Shopify preview showing the CustoMeow button with the original buy buttons hidden" />
+</Frame>
+
+</Step>
+</Steps>
+</Tab>
+<Tab title="SHOPLINE">
+<Steps>
+<Step title="Open the default product template">
+
+In SHOPLINE, go to **Online Store** → **Design**. Click **Design** for your active theme. Use the page selector at the top to open the default product detail template.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/aTmJEbsphhEGCjiDUIj04dde35U.png?width=1600&height=1025" alt="Default product detail template in the SHOPLINE theme editor" />
+</Frame>
+
+</Step>
+<Step title="Add the CustoMeow block">
+
+Hover over the product details section and click **+** on the right. Open **Apps** and select the CustoMeow button block.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/5GjHQAsYJZR7lRErLkITNRwBFKA.png?width=1600&height=1025" alt="CustoMeow button block in the SHOPLINE app list for product details" />
+</Frame>
+
+</Step>
+<Step title="Position the button and save">
+
+Drag the CustoMeow block above the original buy buttons. Once the new button appears in the preview on the right, hide the original buy buttons and click **Save**.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/DU7XbgGeJ6xp4oNehxhdcL2O4g.png?width=1600&height=1025" alt="SHOPLINE preview showing the customization button with the original buy buttons hidden" />
+</Frame>
+
+</Step>
+</Steps>
+</Tab>
+<Tab title="Shoplazza">
+<Steps>
+<Step title="Open the default product template">
+
+In Shoplazza, open your themes and click **Edit** for the active theme. Use the page selector at the top to open the default product detail template.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/gbDlX8HPnTYdlOjLt1p7AkBgPE.png?width=1600&height=1025" alt="Default product detail template in the Shoplazza page selector" />
+</Frame>
+
+</Step>
+<Step title="Add the CustoMeow block">
+
+In the product details section, click **Add content** and select the CustoMeow button block.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/G3O1XfBT0IG1xipCCOu8UfvQDc.png?width=1600&height=1025" alt="CustoMeow button block in the Shoplazza content menu" />
+</Frame>
+
+</Step>
+<Step title="Position the button and save">
+
+Move the CustoMeow block above the original buy buttons. Once the new button appears in the preview, hide the original buy buttons and save your changes.
+
+<Frame>
+<ZoomableImage src="https://framerusercontent.com/images/1mObjDP8rhTZW6pFPLVWJmKjizk.png?width=1600&height=1025" alt="Shoplazza preview showing the customization button with the original buy buttons hidden" />
+</Frame>
+
+</Step>
+</Steps>
+</Tab>
+</Tabs>
+
+## Test your storefront
+
+Return to CustoMeow and follow the prompts to finish connecting your store. Then [link a customization feature to a product or SKU](/getting-started/product-integration). Adding the button alone won’t assign a feature to your products.
+
+- **Personalized products**. Open a linked product and select the matching variant. Customize it, add it to the cart, and check that the cart shows the right product and variant.
+- **Regular products**. Open a product that uses the same default template but has no linked feature. Check that you can add it directly to the cart without entering any personalization details.
+
+## Frequently asked questions
+
+<AccordionGroup>
+<Accordion title="Why does a personalized product only show Add to cart?">
+
+Check that the product uses the default product template in your active theme. Then verify the store, product, and SKU in CustoMeow. If you linked a single SKU, select that variant on the product page and try again.
+
+</Accordion>
+<Accordion title="Why are there two sets of buy buttons?">
+
+Check whether the theme editor shows both the original buy buttons and the CustoMeow block. Once you see the CustoMeow button in the preview, hide the original block, save, and reload the product page.
+
+</Accordion>
+<Accordion title="Why did the button disappear after I changed themes?">
+
+Check that the new theme’s default product template includes the CustoMeow block. In CustoMeow, go to **Stores**, find the store, and click **Reconnect**. Test both personalized and regular products again.
+
+</Accordion>
+</AccordionGroup>
+
+To change the button text, styling, or sticky button bar, see the [CustoMeow button settings guide](https://customeow.io/tutorial/instructions-for-using-customeow-buttons-block).

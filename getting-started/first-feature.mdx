@@ -1,0 +1,431 @@
+---
+title: "Beginner Guide: Create Your First Customization Feature Step by Step"
+sidebarTitle: "Photo upload and engraving"
+description: "Build your first CustoMeow customization feature with image uploads, text engraving, and a live preview. Follow the steps to configure, test, and save."
+icon: "pencil-ruler"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+**Customization feature: image upload + text engraving**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/67e61aa3-d7f1-4053-884c-e45a38c88322.png?x-oss-process=image/format%2Cwebp" alt="Finished photo and engraving form" />
+</Frame>
+
+<Note>
+**Note:** The labels “1” and “2” in the tutorial images only indicate the click order in that screenshot.
+</Note>
+
+## 1. Create a customization feature
+
+<Steps>
+
+<Step title="Create a blank feature set">
+
+Click **Feature Set** in the left-hand menu, then click **Create** in the upper-right corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ab4475a7-4ce0-44bb-bb70-47f6046fcceb.png?x-oss-process=image/format%2Cwebp" alt="Open the feature list" />
+</Frame>
+
+Click **Create a blank feature set**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/6728ced2-6d6f-47db-a96b-fe3f58487d1f.png?x-oss-process=image/format%2Cwebp" alt="Create a blank feature set" />
+</Frame>
+
+Click **Skip**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/4b0410c1-20a9-4797-8b0d-062874acbebd.png?x-oss-process=image/format%2Cwebp" alt="Skip setup" />
+</Frame>
+
+</Step>
+
+<Step title="Explore the builder and rename your feature">
+
+You are now on the customization-feature builder page.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/1a3de54b-eaf8-428a-8ce7-5c51cbf56f84.png?x-oss-process=image/format%2Cwebp" alt="View the editor" />
+</Frame>
+
+Click the upper-left corner to rename the customization feature. Press Enter when you are done.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/890b4edf-f7ec-4335-8da6-5f55df1e1981.png?x-oss-process=image/format%2Cwebp" alt="Edit and confirm the feature set name, view 1" />
+</Frame>
+
+<Accordion title="View 3 more screenshots">
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ffaf85e1-cfb4-4142-afee-bc35d1dac929.png?x-oss-process=image/format%2Cwebp" alt="Edit and confirm the feature set name, view 2" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/1ca71a9d-3096-4840-b13b-a140a8629703.png?x-oss-process=image/format%2Cwebp" alt="Edit and confirm the feature set name, view 3" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/36c0d7c0-5b18-488d-94f3-f1cb743a362a.png?x-oss-process=image/format%2Cwebp" alt="Edit and confirm the feature set name, view 4" />
+</Frame>
+</Accordion>
+
+</Step>
+
+</Steps>
+
+## 2. Add image-upload and text components
+
+<Steps>
+
+<Step title="Find and add components">
+
+The panel on the left is the component library. Merchants can build a customization feature by adding components to the workspace on the right.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/806bbab3-36bb-4637-ae01-55942183f251.png?x-oss-process=image/format%2Cwebp" alt="Find and insert a component from the library, view 1" />
+</Frame>
+
+Scroll down to view more components.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/2fd44638-e5af-422f-b78a-1515c27628f7.gif" alt="Find and insert a component from the library, view 2" />
+</Frame>
+
+Click a component category.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/3f01b2cf-0a49-4c5a-94e3-86e518f6e85e.gif" alt="Find and insert a component from the library, view 3" />
+</Frame>
+
+Once you find the component you want, drag it to the workspace on the right, or click the **+** icon that appears when you hover over the component.
+
+**Drag and drop**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/482b2a50-9a52-4279-9548-460b3beb0fa1.gif?x-oss-process=image/format%2Cwebp" alt="Find and insert a component from the library, view 4" />
+</Frame>
+
+**Click the Add button**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/30221d80-c35f-42ba-8769-4292689311b0.png?x-oss-process=image/format%2Cwebp" alt="Find and insert a component from the library, view 5" />
+</Frame>
+
+</Step>
+
+<Step title="Add an image-upload component">
+
+Now, add an image-upload component.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ac3e8666-89e1-42cb-8f9d-46ce4a67d8af.png?x-oss-process=image/format%2Cwebp" alt="Insert a photo upload field" />
+</Frame>
+
+After adding a component, its configuration options automatically expand on the left. You can enter a component title (Label), among other settings.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/4e52a6f7-3b5f-4103-8130-249824ba5bfa.png?x-oss-process=image/format%2Cwebp" alt="Set the upload label" />
+</Frame>
+
+</Step>
+
+<Step title="Configure image cropping">
+
+Add an image-cropping feature to the image-upload component.
+
+**1. Configure the crop ratio**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/437b0b51-4722-4dcb-8d9f-a948fb1e0b5a.png?x-oss-process=image/format%2Cwebp" alt="Open cropping options" />
+</Frame>
+
+**2. Select Set crop ratio, then click Done**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/c5cfb67e-8f50-4fa2-be62-46369908fcf9.png?x-oss-process=image/format%2Cwebp" alt="Confirm the ratio" />
+</Frame>
+
+After configuration, you can see that the crop feature is enabled.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/784559b6-5ee2-4dc9-b4b9-1cad69e89398.png?x-oss-process=image/format%2Cwebp" alt="Verify that cropping is on" />
+</Frame>
+
+</Step>
+
+<Step title="Add a text component">
+
+Click the small Back button in the upper-left corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ad47bec8-d0bc-4901-8c30-f5c21d952f13.png?x-oss-process=image/format%2Cwebp" alt="Return to the library and insert a text field, view 1" />
+</Frame>
+
+Click **Add Component**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/a18d600e-95cc-47a9-9b99-e265aa090a3d.png?x-oss-process=image/format%2Cwebp" alt="Return to the library and insert a text field, view 2" />
+</Frame>
+
+Add a **Text** component.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/643ae657-6607-4f20-8815-223d1a33accb.png?x-oss-process=image/format%2Cwebp" alt="Return to the library and insert a text field, view 3" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/fdf7670f-7eb9-4a5e-8798-35c863fa61ae.png?x-oss-process=image/format%2Cwebp" alt="Return to the library and insert a text field, view 4" />
+</Frame>
+
+</Step>
+
+<Step title="Reorder components">
+
+To change the component order, drag and drop the components.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/fc5fa494-2e2b-42fb-8528-8552b13c389f.gif" alt="Drag fields to reorder them" />
+</Frame>
+
+or
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ec7de7c7-f41d-4db7-8b04-6c79ab4aad66.gif" alt="Review the new field order" />
+</Frame>
+
+</Step>
+
+</Steps>
+
+## 3. Preview, test, and save
+
+When you finish building the feature, click **Preview & Save** in the upper-right corner to enter the customization-feature preview.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/37d3c2eb-5dcc-4824-b74a-61866715a48e.png?x-oss-process=image/format%2Cwebp" alt="Open Preview & Save" />
+</Frame>
+
+### Mobile modal-style preview
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ac3c8190-03ab-4b36-b5e0-4e48ce0e77e7.png?x-oss-process=image/format%2Cwebp" alt="Mobile form preview" />
+</Frame>
+
+### Desktop modal-style preview
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/46e463f3-5aa5-413a-a5ce-c9cedb1ae6e5.png?x-oss-process=image/format%2Cwebp" alt="Desktop form preview" />
+</Frame>
+
+On this page, you can test the customization feature by uploading images, entering text, and more.
+
+Once everything looks correct, click Save in the upper-right corner.
+
+### Integrate with your product detail page
+
+Once the customization feature is built, the next step is integration.
+
+[How to Integrate a Customization Feature into a Product Landing Page (Product Detail Page)](/getting-started/product-integration)
+
+## 4. Add a preview to your customization feature
+
+Next, add a preview to your customization feature.
+
+Merchants need to complete the following:
+
+1. Create the design template.
+2. Connect the component data with the design-template layers.
+
+<Steps>
+
+<Step title="Create a preview design template">
+
+**Create a 2D preview**
+
+First, create the design template.
+
+1. Click **Preview Design** in the left navigation.
+2. Click **Create** in the upper-right corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/0c16f94b-cd04-4ec5-a344-70448370f59f.png?x-oss-process=image/format%2Cwebp" alt="Create a design" />
+</Frame>
+
+Choose **2D Preview**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/b40639f9-001d-4bda-94cd-6120ab27a192.png?x-oss-process=image/format%2Cwebp" alt="Choose 2D preview" />
+</Frame>
+
+You are now in the Preview Design canvas. You can still double-click the upper-left corner to rename the preview design template; this is not demonstrated here.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/4dd39864-4ebc-407e-ae14-1a7daf383df5.png?x-oss-process=image/format%2Cwebp" alt="Open the canvas" />
+</Frame>
+
+**Add the product mockup and preset image**
+
+Try dragging assets from a local folder onto the canvas. First, upload a blank product mockup.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/bc93e824-d6e9-4d5e-87d5-6f87f9677a2f.gif" alt="Place the base image" />
+</Frame>
+
+This product supports image upload and text engraving, so first add the preset image for the image-upload position to the preview design.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/fcd78ac7-6134-4598-842c-b2daf98e6925.gif" alt="Position the sample photo" />
+</Frame>
+
+After adjusting it, click an empty area of the canvas.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/7e5c627c-32c7-4e53-894d-3da0146b6d79.png?x-oss-process=image/format%2Cwebp" alt="Check placement" />
+</Frame>
+
+**Add a text layer**
+
+Click **Add Design Element**.
+
+- There are many types of design-element layers, including text, shape, image, and calendar layers.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/e1265033-f783-4fec-bc10-478d070aa9cd.png?x-oss-process=image/format%2Cwebp" alt="Add a text layer and position the engraving, view 1" />
+</Frame>
+
+Click **Add Text Layer**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/a7585f55-37ac-4534-93fc-fbca9301a6bf.png?x-oss-process=image/format%2Cwebp" alt="Add a text layer and position the engraving, view 2" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/3a9fb019-2aa6-4a65-b885-a63156bd2839.png?x-oss-process=image/format%2Cwebp" alt="Add a text layer and position the engraving, view 3" />
+</Frame>
+
+**Adjust the position and save**
+
+Drag the text layer on the canvas to adjust its position. When finished, click Save in the upper-right corner to complete the preview design template.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/8a121829-1454-44b9-8a66-a360c33c90cc.gif" alt="Add a text layer and position the engraving, view 4" />
+</Frame>
+
+</Step>
+
+<Step title="Connect components to design layers">
+
+**Import the preview design template**
+
+Return to the customization-feature page and click **Add Component**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/cf49077c-fb21-487a-9f0a-a2086cb19966.png?x-oss-process=image/format%2Cwebp" alt="Add a preview component and import the saved template, view 1" />
+</Frame>
+
+Add a Preview component.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/438a2c4f-6cbe-42bc-94f1-a37d06abbef0.png?x-oss-process=image/format%2Cwebp" alt="Add a preview component and import the saved template, view 2" />
+</Frame>
+
+Click **Import**, then select the preview design template you just created.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/b6a0ea6c-a39f-4fab-b6a2-10d4e09b2d13.png?x-oss-process=image/format%2Cwebp" alt="Add a preview component and import the saved template, view 3" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/4ac1a9ed-b2d1-4e7b-8ab3-7dac30c166ba.png?x-oss-process=image/format%2Cwebp" alt="Add a preview component and import the saved template, view 4" />
+</Frame>
+
+At this step, AI can recognize layers and create components automatically, but this tutorial skips that step.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ccee9492-dfb3-4080-88b2-0f4a7f53a99a.png?x-oss-process=image/format%2Cwebp" alt="Add a preview component and import the saved template, view 5" />
+</Frame>
+
+**Add custom layers**
+
+After adding the component, click the Workflow panel at the bottom to connect component data with design layers.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/9c91fd6a-2f0b-4268-b12a-abcb6ea2bf1e.png?x-oss-process=image/format%2Cwebp" alt="Open Workflow" />
+</Frame>
+
+Click **Add Custom Layer** in the Preview component.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/65bc51dc-0049-4607-8011-cb414122483e.png?x-oss-process=image/format%2Cwebp" alt="Add custom layers" />
+</Frame>
+
+After opening it, first expand the text layer.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/f2acb3e8-1ea7-42e0-b79b-120c780e0860.png?x-oss-process=image/format%2Cwebp" alt="Expand the text layer" />
+</Frame>
+
+After expanding it, you will find options such as content, color, outline color, font, and size.
+
+Select the appropriate layer, set it as a **Custom Layer**, then click Add.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/4d9ce1ce-1c1c-4782-9caa-5181d0fab7f4.png?x-oss-process=image/format%2Cwebp" alt="Choose text properties" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ab05a218-ff35-4376-8a9a-835642fb201c.png?x-oss-process=image/format%2Cwebp" alt="Select editable layers" />
+</Frame>
+
+Return to the WorkFlow page, where you can see that the custom layer has been added.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/066b8bfa-ce6f-4a37-8c14-12e5ad70e802.png?x-oss-process=image/format%2Cwebp" alt="Check the new inputs" />
+</Frame>
+
+**Connect components to custom layers**
+
+Next, connect the nodes.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/f7921643-dc75-40f2-8f53-a8f3c9d6bda5.gif" alt="Drag the output to the matching input" />
+</Frame>
+
+The connections are complete.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/36d83409-783c-4c5b-9621-1350fcf63da4.png?x-oss-process=image/format%2Cwebp" alt="Check both connections" />
+</Frame>
+
+**Preview the final result**
+
+Click Preview in the upper-right corner to see the result.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/0f26d045-2e44-4b21-87c9-676d2e680a03.gif" alt="Check the final photo and engraving preview" />
+</Frame>
+
+</Step>
+
+</Steps>
+
+## Further Reading
+
+### Getting Started
+
+- [Connect Your Store](/getting-started/connect-store)
+- [How to Integrate a Customization Feature into a Product Landing Page (Product Detail Page)](/getting-started/product-integration)
+
+### Advanced Features
+
+- [Templates in CustoMeow](/getting-started/templates)
+- [Use Component Conditions to Control Whether Components Are Shown or Hidden](/getting-started/conditions)
+- [What Can Workflow Do?](/getting-started/workflow)
+
+### Add-on Pricing and Upselling
+
+- [What Is an Add-on Price Product?](/getting-started/add-on-price)
+- [What Is an Upsell Product?](/getting-started/upsells)
+- [Cart Binding for Add-Price and Upsell Products](/getting-started/cart-binding)

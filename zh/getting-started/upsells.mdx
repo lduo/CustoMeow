@@ -1,0 +1,211 @@
+---
+title: "什么是追销产品？"
+sidebarTitle: "设置追销"
+description: "了解定制喵追销产品如何在定制加车后推荐礼品包装、贺卡等商品，学习添加追销商品、设置单选与默认勾选，并预览保存追销弹层。"
+icon: "gift"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+## 关于追销产品
+
+追销产品即当消费者完成定制和加车操作后，弹层出现商家的推荐加购列表。（类似于淘宝的顺手买）
+
+追销产品一般会有礼品包装袋，手写贺卡，虚拟会员卡等等。
+
+体验链接↓
+
+[https://demo-shopify.customeow.io/products/custom-license-plate-personalized-us](https://demo-shopify.customeow.io/products/custom-license-plate-personalized-us)
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/96289eb0-70c3-4dd8-809b-aa3422047a07.png?x-oss-process=image/format%2Cwebp" alt="顾客在追销弹窗中选择推荐商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+## 如何配置追销产品？
+
+<Note>
+功能实现原理：
+
+定制喵会读取并引用店铺中的真实产品，然后塞进加购弹层里面。当消费者勾选后会一同加入到购物车中。
+</Note>
+
+<Steps>
+
+<Step title="创建店铺商品">
+
+首先，需要你在独立站创建一个商品。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/6d850405-8b3d-4ae5-820a-86950fe43555.png?x-oss-process=image/format%2Cwebp" alt="在店铺后台创建推荐商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="进入追销管理">
+
+然后来到定制喵的集成页面，点击Upsell
+
+**按SKU集成：**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/433aa6fc-c0cc-460b-a5b8-7068e37c48f1.png?x-oss-process=image/format%2Cwebp" alt="按 SKU 打开追销" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+**按产品集成：**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/c5f34c0d-3cd4-49d3-8fe2-e3cfb5384a9c.png?x-oss-process=image/format%2Cwebp" alt="按商品打开追销" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+点击后，会弹出追销管理的弹窗。
+
+你曾所创建的追销都会在这里显示。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/b007fe90-0df5-483e-8566-0dda5ccfdf22.png?x-oss-process=image/format%2Cwebp" alt="查看已有追销" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+点击管理，可进行批量删除，复制追销，编辑追销等操作
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/d0af872c-90ef-468f-9d83-fe34884ae531.png?x-oss-process=image/format%2Cwebp" alt="打开管理菜单" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/ce4f5806-5cb3-423e-8e2d-9bd8cb6fa6ea.png?x-oss-process=image/format%2Cwebp" alt="核对所选追销" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="创建并配置追销">
+
+点击创建追销
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/8809fc9c-7521-4e46-8857-766f8fcc8262.png?x-oss-process=image/format%2Cwebp" alt="新建追销" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+来到了追销配置页面。
+
+1. 修改追销名字
+
+2. 修改当前追销弹层的标题（修改后在右侧视图会直接显示）
+
+3. 添加追销商品
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/a5ac0ee3-aad4-41cd-93e7-39f6b955e84f.png?x-oss-process=image/format%2Cwebp" alt="编辑名称和弹窗标题" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="添加追销商品">
+
+点击添加追销产品，定制喵会读取你店铺中的产品。（这也是为什么第一步需要你在独立站创建产品）
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/1cc204d9-a196-4f65-9c72-3f9aee0ae4db.png?x-oss-process=image/format%2Cwebp" alt="打开商品选择器" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+选择一个产品
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/206b71c0-5afb-4ed6-9631-68616246abdb.png?x-oss-process=image/format%2Cwebp" alt="选中商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+可以选择产品的变体属性，如果没有，选择defaut Title即可
+
+点击添加
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/9a87e69b-3a7a-481d-8b04-7c6d7a3e8527.png?x-oss-process=image/format%2Cwebp" alt="选择变体后添加" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+添加成功
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/da641ec4-4493-41b1-821a-d99001b96e45.png?x-oss-process=image/format%2Cwebp" alt="核对第一件商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+可以添加多个产品
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/b07923c9-74b4-454b-b6f8-bfcd7ad8227d.png?x-oss-process=image/format%2Cwebp" alt="添加更多推荐商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="设置单选与默认勾选">
+
+我们是默认消费者可以在该追销弹层里勾选多个产品，如果你只想让消费者在当前追销弹层只勾选一个，可以点击「Choose Only One」按钮
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/dab8a2f4-afb2-4705-991f-3ae373638914.png?x-oss-process=image/format%2Cwebp" alt="开启单选" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+点击后可配置默认勾选产品
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/0ac18975-7f55-4bd0-8a70-07610a4718f8.png?x-oss-process=image/format%2Cwebp" alt="设置默认商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="添加更多追销弹层">
+
+点击右上角「New Upsell Set」，可以增加追销弹层
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/1296520e-0d99-4ad4-ae97-e9c322dcf6ca.png?x-oss-process=image/format%2Cwebp" alt="新增追销弹窗" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+新追销弹层里的文案，产品都可以自由编辑
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/be53d239-b578-48f9-9e98-65628d8bccf8.png?x-oss-process=image/format%2Cwebp" alt="为新弹窗设置文案和商品" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="预览、保存并集成">
+
+配置完成后，点击右上角「Preview & Save」，可结合定制功能预览整个流程
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/5d71cd43-6bfe-481a-83be-643c799566d9.png?x-oss-process=image/format%2Cwebp" alt="预览追销流程" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+继续点击Save，追销会自动集成
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/36adafdb-a0d3-4d0b-8a8a-81490a0a0018.png?x-oss-process=image/format%2Cwebp" alt="保存追销" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+集成成功
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261026/ac735aec-1122-4bd3-9961-e6a412660ed8.png?x-oss-process=image/format%2Cwebp" alt="核对集成状态" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+</Steps>
+
+## 拓展阅读
+
+### 新手入门
+
+- [连接店铺](/zh/getting-started/connect-store)
+- [新手向：跟着教程创建你的第一个定制功能](/zh/getting-started/first-feature)
+- [如何让「定制功能」集成到产品落地页？（产品详情页）](/zh/getting-started/product-integration)
+
+### 进阶功能
+
+- [定制喵中的「模板」](/zh/getting-started/templates)
+- [使用组件的条件判断实现组件的显示隐藏控制](/zh/getting-started/conditions)
+- [工作流-WorkFlow能干什么](/zh/getting-started/workflow)
+
+### 加价与追销
+
+- [什么是加价产品？](/zh/getting-started/add-on-price)
+- [关于加价产品和追销产品以及其在购物车绑定方法](/zh/getting-started/cart-binding)

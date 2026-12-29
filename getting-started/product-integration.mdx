@@ -1,0 +1,316 @@
+---
+title: "How to Integrate a Customization Feature into a Product Landing Page (Product Detail Page)"
+sidebarTitle: "Link products and SKUs"
+description: "Learn how to integrate CustoMeow customization features by SKU or product, configure POD products, and choose the right method for your store."
+icon: "shopping-bag"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+## Online customization products
+
+Online customization products can be integrated in two ways: by SKU or by product.
+
+### What is the difference?
+
+| Integration method | When to use it |
+|---|---|
+| **By SKU** | Choose SKU-based integration if different product attributes require different customization features. For example, one product may have three colors, each requiring a different preview. |
+| **By product** | Choose product-based integration if the entire product needs only one customization feature. |
+
+<Warning>
+**Important:** Product-based integration takes priority over SKU-based integration. If a product already has a product-level feature and you add a SKU-level feature to one of its SKUs, the product-level feature will still appear on the product detail page.
+</Warning>
+
+<Note>
+API stores, Etsy, TikTok, and similar non-mainstream self-hosted platforms can only be integrated by SKU.
+</Note>
+
+Before integrating, make sure the correct store is selected.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/3e441e6b-034c-483c-9132-0a0fecaeb5fb.png?x-oss-process=image/format%2Cwebp" alt="Check the current store" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/59f1b11c-2db6-4690-bb18-424ada9a9dc5.png?x-oss-process=image/format%2Cwebp" alt="Switch to the target store" />
+</Frame>
+
+### Integration by SKU
+
+First, click the store in the upper-left corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/0617c853-be0e-495a-8935-4cfb9a521360.png?x-oss-process=image/format%2Cwebp" alt="Open the store" />
+</Frame>
+
+then go to **Store → Custom Product SKUs → By SKU**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/8a5377c9-d71c-4a97-8c27-e814033ce642.png?x-oss-process=image/format%2Cwebp" alt="Switch to By SKU" />
+</Frame>
+
+<Steps>
+
+<Step title="Add a SKU">
+
+Click **ADD SKU** in the upper-right corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/4e917eaa-ce47-46c0-8008-d0e596b12dcf.png?x-oss-process=image/format%2Cwebp" alt="Add a SKU" />
+</Frame>
+
+</Step>
+
+<Step title="Enter the SKU">
+
+Enter the SKU.
+
+<Note>
+**SKU format:** SKUs support only English letters, numbers, and the symbols `-`, `#`, and `_`.
+</Note>
+
+**Where to find a product SKU in Shopify**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/1b3cec78-cf5b-454a-8230-15c6e944b0a5.png?x-oss-process=image/format%2Cwebp" alt="Find a SKU in Shopify" />
+</Frame>
+
+**Shopline**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/50f6240d-f335-4f13-8956-0fa2e53f5ee8.png?x-oss-process=image/format%2Cwebp" alt="Find a SKU in SHOPLINE" />
+</Frame>
+
+**Shoplazza**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/7dc4149b-fb0e-44a3-85f6-c55956fb719b.png?x-oss-process=image/format%2Cwebp" alt="Find a SKU in Shoplazza" />
+</Frame>
+
+</Step>
+
+<Step title="Confirm the SKU">
+
+After entering it, click **Add**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/bf79b887-4b86-4dad-8bbe-90f3f9d3ca2e.png?x-oss-process=image/format%2Cwebp" alt="Confirm the SKU" />
+</Frame>
+
+</Step>
+
+<Step title="Add a customization feature">
+
+After adding the SKU, click **Add Feature** to add a customization feature.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/06cc34b1-57b0-4374-8246-5625de2245e2.png?x-oss-process=image/format%2Cwebp" alt="Add a feature to the SKU" />
+</Frame>
+
+You can also select multiple SKUs on the left to batch-add, remove, or edit customization features and upsells.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/c107f821-8b6a-4491-83a6-fd9032bce570.png?x-oss-process=image/format%2Cwebp" alt="Select several SKU rows" />
+</Frame>
+
+- If a SKU no longer needs a customization feature, delete that SKU in CustoMeow.
+
+</Step>
+
+</Steps>
+
+### Integration by product
+
+First, click the store button in the upper-left corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/745310a8-f775-47c7-af46-957d17141ac4.png?x-oss-process=image/format%2Cwebp" alt="Open the store" />
+</Frame>
+
+then go to **Store → Custom Product SKUs → Product**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/9911a9ca-865a-47e3-8905-c3cdd3f571d5.png?x-oss-process=image/format%2Cwebp" alt="Switch to product links" />
+</Frame>
+
+<Steps>
+
+<Step title="Add a product">
+
+Click **ADD PRODUCT** in the upper-right corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/ff9f603f-84ed-41b4-bebf-3387c60f5db8.png?x-oss-process=image/format%2Cwebp" alt="Open the product list" />
+</Frame>
+
+</Step>
+
+<Step title="Select products">
+
+All products in the store will be loaded. Select the products that need the feature.
+
+</Step>
+
+<Step title="Confirm your selection">
+
+Click **Add**.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/e6f191a7-76ae-4e55-9959-27ba7dabd8a8.png?x-oss-process=image/format%2Cwebp" alt="Confirm selected products" />
+</Frame>
+
+</Step>
+
+<Step title="Add a customization feature">
+
+Click **Add Feature** to add a customization feature.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/c84f4806-3252-4627-b6d5-2adc82e1167c.png?x-oss-process=image/format%2Cwebp" alt="Assign a feature to the product" />
+</Frame>
+
+</Step>
+
+</Steps>
+
+## POD
+
+Integration varies by store type:
+
+major self-hosted platforms and WooCommerce use product-based integration;
+
+API stores can only be integrated through **Product Publish**.
+
+### Integration by product
+
+Go to **CustoMeow Store → POD Products**.
+
+<Steps>
+
+<Step title="Add a product">
+
+Click **ADD PRODUCT** in the upper-right corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/d1ecc135-0152-4703-8e66-0177ff27cbd3.png?x-oss-process=image/format%2Cwebp" alt="Add a POD product" />
+</Frame>
+
+</Step>
+
+<Step title="Select products">
+
+All store products will be loaded. Select products, then click **ADD** in the lower-right corner.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/23840de4-9f6b-4b1f-8552-95e6771404d5.png?x-oss-process=image/format%2Cwebp" alt="Confirm the product" />
+</Frame>
+
+</Step>
+
+<Step title="Edit the product">
+
+After adding a product, click **Edit** in the highlighted area.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/1cd8bb99-752c-4eef-9f65-039735567654.png?x-oss-process=image/format%2Cwebp" alt="Edit the new entry" />
+</Frame>
+
+</Step>
+
+<Step title="Configure variants and Mockups">
+
+You are now on the POD product page, which displays all product variants, styles, and basic specifications.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/3d15bf58-9fa8-47df-a54b-d96d9db566a8.png?x-oss-process=image/format%2Cwebp" alt="Review variants" />
+</Frame>
+
+Below the variants is **Allow selecting multiple options within POD designer.**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/9729efc5-58f4-4753-a09e-3ac61c4036cb.png?x-oss-process=image/format%2Cwebp" alt="Locate the multiple-options setting" />
+</Frame>
+
+When enabled, customers can select other product variants and add them to the cart in the designer.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/2b432f5f-8ac1-4fc6-85cb-09fc173c94c2.png?x-oss-process=image/format%2Cwebp" alt="Switch variants in the designer" />
+</Frame>
+
+<Warning>
+**When to enable this option:**
+
+- Enable it when all sizes use one Mockup.
+- It can also be enabled for different materials when the Mockup design-area settings and production result are identical.
+- **Do not enable it when design-area parameters differ.**
+</Warning>
+
+Scroll down to view more detailed variant items.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/5b3f9fba-5beb-4842-9cca-d3f4e4be7fdf.png?x-oss-process=image/format%2Cwebp" alt="Expand the group to inspect individual variants, view 1" />
+</Frame>
+
+Click the highlighted area to expand more detailed variant options.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/649d49f2-2b84-4e5a-8dd7-c03a6558ce67.png?x-oss-process=image/format%2Cwebp" alt="Expand the group to inspect individual variants, view 2" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/8228750a-3a60-4b56-a1fc-de822e5b03e0.png?x-oss-process=image/format%2Cwebp" alt="Expand the group to inspect individual variants, view 3" />
+</Frame>
+
+Here, you can add a Mockup to an entire variant group.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/0405a002-6507-46cc-8106-4d364db8792b.png?x-oss-process=image/format%2Cwebp" alt="Choose a group mockup" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/77a486ed-802f-4bd1-a0ee-a649f54df61c.png?x-oss-process=image/format%2Cwebp" alt="Check the group assignment" />
+</Frame>
+
+You can also add a Mockup separately to individual variants.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/d0bae087-043e-4467-85a6-32b04c110de0.png?x-oss-process=image/format%2Cwebp" alt="Select a variant" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/20bb25bc-94aa-4c92-9eaa-1331d9dc41a8.png?x-oss-process=image/format%2Cwebp" alt="Assign its own mockup" />
+</Frame>
+
+</Step>
+
+<Step title="Complete the integration">
+
+After adding everything, scroll back to the top and click **INTEGRATE** in the upper-right corner to complete POD product integration.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/53ee26e2-4446-4450-8785-141019743aa6.png?x-oss-process=image/format%2Cwebp" alt="Confirm POD integration" />
+</Frame>
+
+</Step>
+
+</Steps>
+
+## Further Reading
+
+### Getting Started
+
+- [Connect Your Store](/getting-started/connect-store)
+- [Beginner Guide: Create Your First Customization Feature Step by Step](/getting-started/first-feature)
+
+### Advanced Features
+
+- [Templates in CustoMeow](/getting-started/templates)
+- [Use Component Conditions to Control Whether Components Are Shown or Hidden](/getting-started/conditions)
+- [What Can Workflow Do?](/getting-started/workflow)
+
+### Add-on Pricing and Upselling
+
+- [What Is an Add-on Price Product?](/getting-started/add-on-price)
+- [What Is an Upsell Product?](/getting-started/upsells)
+- [Cart Binding for Add-Price and Upsell Products](/getting-started/cart-binding)

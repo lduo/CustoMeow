@@ -1,0 +1,635 @@
+---
+title: "定制喵中的「模板」"
+sidebarTitle: "模板与样机"
+description: "定制喵模板选择指南：比较 2D、3D 预览、样机和生产设计的用途与组件搭配，了解 Mockup 设计区域、填充方式及样机复用方法。"
+icon: "layers"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+## 模板种类
+
+目前定制喵中一共有五种模板，分别是：
+
+- 2D Preview Design(2D预览设计)
+
+- 3DPreview Design (3D预览设计)
+
+- Mockup Desgin(样机设计)
+
+- Production Design(生产设计)
+
+- Production & Preview Design (生产&预览设计)
+
+## 为什么有这么多模板？
+
+为了满足不同场景的需求，比如：
+
+- C端只需要展示定制效果，不涉及到DPI以及图片格式要求，可以使用2D Preview Design(2D预览设计)；
+
+- 只需要生产印刷图，不需要预览效果，可以使用生产模板；
+
+- 除了预览效果，还需要一张300DPI，JPG格式的生产印刷图，预览效果是平面的，如亚克力摆件和钥匙扣，可以使用Production & Preview Design (生产&预览设计)；
+
+- 生产印刷和预览效果都要，预览效果并不是平面的，可以使用Mockup Desgin(样机设计)；
+
+- 会做3D模型并上传到Sketchfab,可以使用3DPreview Design (3D预览设计)
+
+……
+
+结合你的业务需求，选择最合适的！
+
+## 为什么有预览组件和设计模板
+
+- **预览组件和模板的关系：**
+
+一幅画，必须由画布+画框组合后，才被挂在墙上展示。
+
+- 一幅画=预览
+
+- 画布=模板
+
+- 画框=预览组件
+
+- 墙上=产品详情页中的定制功能
+
+## 我该如何选择哪个预览组件和模板
+
+<Note>
+**所有制作都离不开工厂，在动手创建模板前，建议先问清楚工厂需要什么样的生产文件，再选择最合适的模板创建。避免浪费劳动！**
+</Note>
+
+- 格式，PNG JPG ?
+
+- 参数，像素比例大小是多少？DPI是多少
+
+- 色彩模式是RGB还是CMYK？
+
+- 图片里是否需要包含产品？
+
+## 模板对应预览组件
+
+不同设计模板需搭配不同的预览组件使用，预览组件之间可实现的效果会有差别。
+
+### 1.「Preview」
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/8632f226-5e36-4399-8525-d36eee34e74a.png?x-oss-process=image/format%2Cwebp" alt="选择预览组件" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+组件可导入2D Preview Design(2D预览设计)，Production Design(生产设计)，Production & Preview Design (生产&预览设计)三种设计模板，该组件**可开启定制图层移动缩放**。
+
+<Warning>
+**但「生产&预览设计」缺少功能支持，不要开启「定制图层移动缩放」**
+</Warning>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/266fa3b5-e72d-466a-89cd-ddda61b7c68d.png?x-oss-process=image/format%2Cwebp" alt="检查图层移动与缩放选项" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+### 2.「3D Preview」组件
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/8f13c431-b77a-4cfd-8006-1e3345bf0e61.png?x-oss-process=image/format%2Cwebp" alt="3D 预览组件的导入入口" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+仅可导入 「3D Preview」组件使用，该组件**不支持定制图层移动缩放**。
+
+### 3.「Mockup Preview」
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/332f94c7-a917-49e5-83e7-ed9bce266334.png?x-oss-process=image/format%2Cwebp" alt="选择样机预览" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+必须导入Mockup Desgin(样机设计)以及Production Design(生产设计)，该组件**不支持定制图层移动缩放**。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/40dbcc9b-c7ea-49c4-b55e-d06c94f524d3.png?x-oss-process=image/format%2Cwebp" alt="区分样机设计和生产设计两个导入位置" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+截图中1是Mockup Desgin(样机设计)，2是Production Design(生产设计)
+
+## 每种模板特点介绍
+
+### 2D Preview Design(2D预览设计)
+
+在菜单栏-预览设计分类中创建
+
+不可在Workflow中作为「生产设计」中引用
+
+仅能合成PNG格式，72DPI的图片
+
+合成的图片尺寸与创建时所选的尺寸一致
+
+无法实现扭曲，透视等效果。
+
+### Production Design(生产设计)
+
+在菜单栏-生产设计中创建
+
+可在在Workflow中作为「生产设计」中引用
+
+合成的图片参数（图片格式，图片色彩格式，像素比例，DPI）与创建时所设置的一致
+
+无法实现扭曲，透视等效果。
+
+### Production & Preview Design (生产&预览设计)
+
+在创建生产设计时勾选「Include preview design (Production & Preview)」（包括预览设计（ 生产&预览））创建
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/fa1f61e3-c801-421d-aa60-4cad15274491.png?x-oss-process=image/format%2Cwebp" alt="开启生产与预览组合模板" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 使用细节：
+
+创建后先设计「生产」部分，设计好后点击右上角Next进入「预览」部分设计
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/40b6c139-0d59-42d5-9ed0-62620617271f.png?x-oss-process=image/format%2Cwebp" alt="进入预览设计" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+进入「预览」部分设计前，需要设置「预览」部分的像素比例
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/ab124606-1c4e-42b1-88d0-913793a8ec01.png?x-oss-process=image/format%2Cwebp" alt="设置预览尺寸" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+进入后，「生产」部分的图层会自动编组，只可整体放大缩小移动以及单独隐藏编组内图层，不可进行其他编辑操作。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/42bca3de-d4d9-41a0-86a7-cd9a068ed955.png?x-oss-process=image/format%2Cwebp" alt="调整图层组" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+完成「预览」部分设计后，点击右上角保存即可。
+
+如需修改「生产」部分，点击左上角返回（切勿使用浏览器内置的后退）。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/ea1db11a-9f52-47fe-87f4-2d79c5a593cc.png?x-oss-process=image/format%2Cwebp" alt="返回生产设计" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+C端只会展示「预览」部分。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/ffa654e0-9576-4e95-b689-98adf6486d01.png?x-oss-process=image/format%2Cwebp" alt="顾客看到的预览效果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+消费提交订单后，预览和生产部分会各自生成图片。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/a5b241ad-f46d-45f7-90a7-158d8d69099a.png?x-oss-process=image/format%2Cwebp" alt="订单分别生成预览图和生产图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+### Mockup Desgin(样机设计)
+
+可以用于在线化定制，也可用于POD模式
+
+可实现扭曲透视效果
+
+在「在线化定制」模式下，必须搭配「Production Design(生产模板)」才可使用。
+
+可以把它想成一个<strong>“展示用的杯子模型”</strong>和一张<strong>“透明贴纸”</strong>。
+
+- 样机就像展示柜里的杯子模型。它不是拿去生产的，主要是让顾客提前看到定制完成后的样子。
+
+- 设计区域就像贴在杯子上的一张透明贴纸。顾客添加的文字、上传的图片、选择的图案，都会先放进这张“透明贴纸”里，再一起显示到杯子上。
+
+样机是用来试效果的产品模型；设计区域是模型上专门用来放定制内容的那块“透明贴纸”。
+
+#### Mockup的产品图
+
+Mockup的产品图应该是白底（可以理解为半成品，未定制），如：
+
+- 毯子
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/4cb04881-bdfb-4256-a729-28861678fbb6.png?x-oss-process=image/format%2Cwebp" alt="毛毯底图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+- 相框挂饰
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/fb609c08-017e-47e6-b6ff-00177be035b1.png?x-oss-process=image/format%2Cwebp" alt="相框挂饰底图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+- 连衣裙
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/31dbdc8f-935f-4db4-bcb0-a8e0b0e03ca0.png?x-oss-process=image/format%2Cwebp" alt="连衣裙底图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 什么是设计区域？
+
+关于设计区域，他应该是基于产品的印刷生产图参数创建（需要咨询实际生产方），比如毛毯的生产图参数是1000 \*1300px 72DPI PNG，创建设计区域时参数如下填写
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/9f86a9c2-cb5d-4aa3-8e90-f3e4eff4c4c6.png?x-oss-process=image/format%2Cwebp" alt="设置设计区域尺寸" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/fc3ee27f-5985-4f32-bb71-2e478bbcf790.png?x-oss-process=image/format%2Cwebp" alt="核对输出格式和分辨率" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 设计区域如何贴合产品图？
+
+随后你可以通过修改定制区域的显示范围以及扭曲来让显示区域（修改显示范围不会改变上一步骤中配置的参数）
+
+##### 1.修改显示范围
+
+##### 2.扭曲-Warp
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/041b56a9-d43e-40ce-bebd-2aa988effa60.png?x-oss-process=image/format%2Cwebp" alt="调整范围并使用扭曲工具贴合商品，第 1 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+关于扭曲的操作演示：[https://youtu.be/Px853BnNOOg](https://youtu.be/Px853BnNOOg)
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/c8d73db0-6873-4f4f-95ca-0ea73096f13e.png?x-oss-process=image/format%2Cwebp" alt="调整范围并使用扭曲工具贴合商品，第 2 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/f91ce068-9e17-47d9-9ae0-59dca563949b.png?x-oss-process=image/format%2Cwebp" alt="调整范围并使用扭曲工具贴合商品，第 3 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+除了扭曲-Warp，还有透视-Perspective以及倾斜-Skew。
+
+##### 透视-Perspective：
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/d69121e5-1302-4a5e-90fd-3b746a6be3d4.png?x-oss-process=image/format%2Cwebp" alt="调整设计区域透视角度，第 1 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Accordion title="查看其余 3 张截图">
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/bd431892-e2d5-4169-8ca1-63889ed1b7d7.gif" alt="调整设计区域透视角度，第 2 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/78d6b3dc-f78d-4c1a-8800-204b70143b47.png?x-oss-process=image/format%2Cwebp" alt="调整设计区域透视角度，第 3 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/2dd2080d-c573-4778-a3f3-4b09bf6c6e86.png?x-oss-process=image/format%2Cwebp" alt="调整设计区域透视角度，第 4 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+</Accordion>
+
+##### 倾斜-Skew：
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/dd75efda-4d17-4c13-8053-9313fd5950e4.gif" alt="使用倾斜工具调整边缘" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 设计区域替换显示图片
+
+在编辑过程中如果难以掌握扭曲或透视角度，可以手动上传「生产图」代替「定制区域」的显示内容。
+
+替换前
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/b44486de-53ab-45f3-9d0f-dfb5d73fd40c.png?x-oss-process=image/format%2Cwebp" alt="原设计区域" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+生产图：
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/4cc7f52d-bd41-4eb6-8e08-3f2a53c1c2d6.png?x-oss-process=image/format%2Cwebp" alt="临时生产图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+替换后
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/03b0f7d6-0072-4a2d-a57b-01801614376b.png?x-oss-process=image/format%2Cwebp" alt="替换后的显示效果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+开始扭曲
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/090eac81-b991-4dd4-9504-041586dd81f4.png?x-oss-process=image/format%2Cwebp" alt="开始扭曲" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/887022bb-56d9-4a32-84b2-74ee7b8c2f36.png?x-oss-process=image/format%2Cwebp" alt="检查贴合结果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+完成扭曲后点击Remove即可去掉
+
+#### 添加Mockup预览图
+
+如果该样机有多个预览图，你可以点击添加图片
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/14633c77-3b73-4ef9-8c9f-487be83d6e75.png?x-oss-process=image/format%2Cwebp" alt="增加预览视角" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 复制设计区域到其他预览图
+
+如果多个预览图共用一个「定制区域」，你可以点击设置好的「定制区域」并按复制快捷键（Ctrl + C/ Com + C），和粘贴快捷键（Ctrl + V/ Com + V）复制过去，如下：
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/93dc43b0-a367-4d6a-80dc-8e7f6375aea6.gif" alt="复制同一个设计区域" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Note>
+反之，点击新增则代表新增，右侧设计区域图层变迁颜色会不同
+</Note>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/8a5c88df-ef93-46fc-85ba-62394aab2690.png?x-oss-process=image/format%2Cwebp" alt="辨认新建区域的图层颜色" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### Mockup测试图
+
+1.中间画布点击后可以上传Test图片，test图片不会出现在C端
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/27e6ef60-abfb-4881-8245-243a9d892918.png?x-oss-process=image/format%2Cwebp" alt="上传测试图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+2.预览图会根据你上传的Test图片实时更新
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/3cab16f8-812f-4054-82b5-1c3bb56b3636.png?x-oss-process=image/format%2Cwebp" alt="检查实时效果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 设置定制区域的填充方式
+
+- Fill-拉伸
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/570a21c6-4b37-48e6-b758-4c0287df019c.png?x-oss-process=image/format%2Cwebp" alt="设置 Fill" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/034aa675-4d0b-4086-8a28-61eadf33ca80.png?x-oss-process=image/format%2Cwebp" alt="查看拉伸效果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+- Cover-填充
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/fa38272b-7107-4cff-ba6b-1b0b0dda7816.png?x-oss-process=image/format%2Cwebp" alt="设置 Cover" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/7b8dcae9-0aaf-4c66-93a5-73990978a24e.png?x-oss-process=image/format%2Cwebp" alt="检查边缘裁剪" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+- Contain-适应
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/7bf4714d-7a4d-4718-9209-881eab3add63.png?x-oss-process=image/format%2Cwebp" alt="设置 Contain" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/d1ed9804-9414-428e-a757-995c50c6fdbd.png?x-oss-process=image/format%2Cwebp" alt="检查图片留白" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 设置图片方向对齐
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/81cd3a62-f030-4600-8ee2-d91706d3ea21.png?x-oss-process=image/format%2Cwebp" alt="选择对齐方向" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/b2384f06-43c7-457c-904c-5c65fd9819c6.png?x-oss-process=image/format%2Cwebp" alt="检查图片对齐效果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 安全线（出血位）
+
+一般用于提醒消费者定制内容摆放最好不要超出此线。
+
+只会出现在C端，并不会影响预览图合成范围以及生产图合成
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/e88b427a-b461-4a1b-b6fa-bb4727d37303.png?x-oss-process=image/format%2Cwebp" alt="设置安全线" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/458906fb-18e7-497b-951a-8019f3d5ae91.png?x-oss-process=image/format%2Cwebp" alt="顾客画布上的安全线" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 参考示意图
+
+添加示意图后，会在C端画布中显示，起到指导消费者定制的作用。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/f22533d0-7f82-435c-8135-aa8c1694b137.png?x-oss-process=image/format%2Cwebp" alt="添加参考示意图并查看顾客端效果，第 1 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Accordion title="查看其余 3 张截图">
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/42694c75-7363-4b75-8dcc-e082e0d6bcd1.png?x-oss-process=image/format%2Cwebp" alt="添加参考示意图并查看顾客端效果，第 2 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/9c0938e1-ee3a-4b20-8229-47653450c1f4.png?x-oss-process=image/format%2Cwebp" alt="添加参考示意图并查看顾客端效果，第 3 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/772a2e39-9fe8-473a-8580-4eec0eb5fd3e.png?x-oss-process=image/format%2Cwebp" alt="添加参考示意图并查看顾客端效果，第 4 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+</Accordion>
+
+#### Enable fill color SVG
+
+开启后，C端设计页面会有颜色选项提供给消费者选择，他并不会影响生产图。（参考示意图需要上传SVG文件才可开启）
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/99197bf5-143a-4ffe-b4e6-3fe00dfbc9ea.png?x-oss-process=image/format%2Cwebp" alt="启用 SVG 填色" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/7f61ff1a-52fd-45d1-842f-2117097dacc9.gif" alt="顾客选择颜色" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Warning>
+请注意，该选项并非开启就能使用，必须需在集成或推送产品到店铺时，勾选颜色并配置颜色选项。↓
+</Warning>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/60219799-51f0-4616-8577-54cbd20bc74b.png?x-oss-process=image/format%2Cwebp" alt="集成时设置颜色选项" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+[如何让「定制功能」集成到产品落地页？（产品详情页）](/zh/getting-started/product-integration) ←里面POD产品集成的时候有讲，可以结合查看理解
+
+#### Bring to front
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/e5df8db9-388b-4258-bcf2-f946892d536f.png?x-oss-process=image/format%2Cwebp" alt="参考图置顶设置" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+开启后只会影响C端设计画布样式，不会影响生产图样式。
+
+开启后并在C端上传图片的样子↓
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/dad4cade-62e6-45fd-b9c0-e4960068ef0c.png?x-oss-process=image/format%2Cwebp" alt="开启后的画布" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+未开启并在C端上传图片的样子↓
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/827ab0cf-0023-46a2-8bd0-fbb93382e1ec.png?x-oss-process=image/format%2Cwebp" alt="关闭后的画布" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 显示定制区域的参数
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/91d6ea24-7808-4360-8245-da0e09b1ff9d.png?x-oss-process=image/format%2Cwebp" alt="查看设计区域参数" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 「在线化定制」模式中的使用方式
+
+「在线化定制」中的样机预览，只能选择 「样机设计」中的其中一张预览图使用以及必须导入「生产设计」。
+
+生产图合成参数与「生产设计」的参数一致。
+
+1.添加样机预览组件后，选择导入样机设计
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/42f8e2c5-78ce-41fa-b593-3ef249eab0c6.png?x-oss-process=image/format%2Cwebp" alt="导入样机" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+2.选择样机设计
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/e222084d-9866-46e8-956d-0a785f90c529.png?x-oss-process=image/format%2Cwebp" alt="选择样机" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+3.选择样机预览图（只能选其中一个）
+
+4.选择设计区域（如有多个设计区域，可以选多个）
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/95430664-5080-42ac-944b-5155c0928c6e.png?x-oss-process=image/format%2Cwebp" alt="选择视角和设计区域" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+5.导入生产设计
+
+如在上一步选择了多个设计区域，这里需要添加多个生产设计；如需多个设计区域使用同一个生产设计，可勾选上方的「Replace all desgin areas wtih a production design」
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/558ffbf1-f527-40cb-8b17-a0df04318719.png?x-oss-process=image/format%2Cwebp" alt="指定生产设计" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+6.点击生产设计
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/a969c84d-dcf7-498d-8a1b-bfbdef3c737e.png?x-oss-process=image/format%2Cwebp" alt="打开生产设计" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+7.完成组件与生产设计图层的数据连接
+
+8.保存并预览
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/b3879d6a-440f-48a0-88e8-6d75e05900a4.png?x-oss-process=image/format%2Cwebp" alt="关联组件" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/318ac9bb-e883-44fc-8754-004d34de7f27.png?x-oss-process=image/format%2Cwebp" alt="保存并检查预览" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+样机设计与生产设计的在样机预览中的关系可以简单理解为:
+
+一个是外壳（样机设计），一个是贴图（生产设计），
+
+贴图贴在外壳上。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/4d1dd60d-93bd-4981-ba55-ecb5f55da0e6.png?x-oss-process=image/format%2Cwebp" alt="对照样机与印刷图" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+因此样机设计一次制作，套用不同的贴图，达到可多次复用。
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/794a290d-924b-4a41-8251-28e315e69a86.png?x-oss-process=image/format%2Cwebp" alt="同一样机搭配不同生产图的效果，第 1 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Accordion title="查看其余 3 张截图">
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/89c79947-d815-4cc7-bcd9-d63cc2262e5e.png?x-oss-process=image/format%2Cwebp" alt="同一样机搭配不同生产图的效果，第 2 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/53a28769-9bf4-44e6-8627-b269f98c5822.png?x-oss-process=image/format%2Cwebp" alt="同一样机搭配不同生产图的效果，第 3 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/635bd343-60ba-40a2-98ac-78b26d8749b3.png?x-oss-process=image/format%2Cwebp" alt="同一样机搭配不同生产图的效果，第 4 步" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+</Accordion>
+
+同时，贴图也可以套用在不同的外壳上并且无需重新连接组件和图层，非常方便。
+
+你只需要复制一个功能出来，然后直接替换外壳即可。
+
+#### 「在线化定制」模式中如何复用Mockup
+
+1.复制已完成的搭建
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/89511e29-a041-4322-86e4-ebdf8bb7ccbf.png?x-oss-process=image/format%2Cwebp" alt="复制功能" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+2.编辑新复制出来的搭建
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/9eda1c6d-e43b-4091-8d96-e681768fc6e7.png?x-oss-process=image/format%2Cwebp" alt="编辑副本" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+3.点击替换（一定要点击替换才会生效）
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/3412761a-d3da-4dbc-8775-4daaecc75c9c.png?x-oss-process=image/format%2Cwebp" alt="点击替换" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+4.选择新的样机
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/19c5e980-26e8-4aaa-b974-2aad4ea2dce7.png?x-oss-process=image/format%2Cwebp" alt="选择新样机" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+5.选择预览图以及设计区域
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/7f4fb383-4106-42e4-8e8d-1c30a39678d2.png?x-oss-process=image/format%2Cwebp" alt="选择设计区域" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+6.确认后可以看到组件与生产设计图层的链接并没有断开，点击预览和保存查看效果
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/a341e990-a8a2-4923-897b-424add06be7d.png?x-oss-process=image/format%2Cwebp" alt="核对原连线" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20260716/eea380ff-8246-4b6e-8929-a1cae41e0b2f.png?x-oss-process=image/format%2Cwebp" alt="保存替换后的预览" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+### 3DPreview Design (3D预览设计)
+
+建议寻找3D设计师，设计完模型后，上传到Sketch Fab，然后在定制喵里引用。
+
+<Note>
+定制喵只负责引用3D模型，本身不提供设计3D模型和修改的功能
+</Note>
+
+## 拓展阅读
+
+### 新手入门
+
+- [连接店铺](/zh/getting-started/connect-store)
+- [新手向：跟着教程创建你的第一个定制功能](/zh/getting-started/first-feature)
+- [如何让「定制功能」集成到产品落地页？（产品详情页）](/zh/getting-started/product-integration)
+
+### 进阶功能
+
+- [使用组件的条件判断实现组件的显示隐藏控制](/zh/getting-started/conditions)
+- [工作流-WorkFlow能干什么](/zh/getting-started/workflow)
+
+### 加价与追销
+
+- [什么是追销产品？](/zh/getting-started/upsells)
+- [什么是加价产品？](/zh/getting-started/add-on-price)
+- [关于加价产品和追销产品以及其在购物车绑定方法](/zh/getting-started/cart-binding)

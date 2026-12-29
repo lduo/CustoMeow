@@ -1,0 +1,131 @@
+---
+title: "Connect Your Store"
+sidebarTitle: "Connect your store"
+description: "Connect your Shopify, SHOPLINE, or Shoplazza store to CustoMeow. Compare connection methods, add CustoMeow buttons, and learn when to reconnect."
+icon: "store"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+CustoMeow currently supports the following store types:
+
+1. Major self-hosted store platforms: Shopify, Shopline, and Shoplazza
+2. Cross-border e-commerce platforms: TikTok Shop, AliExpress, and Etsy
+3. WooCommerce
+4. API
+
+Connection methods vary by store type. However, CustoMeow supports connecting multiple stores to one account, so merchants only need to register one CustoMeow account.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/8f43afd6-9c06-40d2-8ea2-99dc4e2f544f.png?x-oss-process=image/format%2Cwebp" alt="Store types available when connecting a store" />
+</Frame>
+
+<Warning>
+**Important:** Installing the CustoMeow app in your e-commerce admin panel does not mean that your store has already been connected. You still need to complete the connection in CustoMeow.
+</Warning>
+
+## 1. Major self-hosted store platforms (Shopify, Shopline, and Shoplazza)
+
+There are two ways to connect a self-hosted store platform:
+
+1. Retrieve the button element.
+2. Add a CustoMeow button to your theme template.
+
+<Note>
+**We strongly recommend the Add Button method:**
+
+1. It lets customization features appear directly on product detail pages.
+2. It supports POD.
+3. As part of the theme template, it offers better compatibility.
+</Note>
+
+### Walkthrough: retrieve the button element
+
+The process is the same for Shopify, Shopline, and Shoplazza. The Shopline walkthrough is used as an example here.
+
+[Install CustoMeow on Shopify](https://help.customeow.io/en/article/install-customeow-on-shopify-jq0jkz/)
+
+### Add a CustoMeow button to your theme template
+
+Click the link below to view the illustrated tutorial.
+
+[View the CustoMeow Buttons tutorial](https://customeow.io/tutorial/instructions-for-using-customeow-buttons-block)
+
+<Warning>
+Regardless of which connection method you choose, it must be completed in the **theme template currently in use**.
+</Warning>
+
+<Warning>
+**Important:** The **Add CustoMeow Button** method only works on the **default product detail page**.
+</Warning>
+
+### Frequently asked questions
+
+<AccordionGroup>
+
+<Accordion title="Q: What if I do not want to use a CustoMeow button for non-customized products, or if I use another customization app?">
+
+A: Create a new product detail page template and assign non-customized products, or products that use other apps, to that template. Assign products that use CustoMeow to the default product detail page.
+
+**1. Create a new product detail page template**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/517fa092-1155-4fc6-a598-789bef9b4a06.png?x-oss-process=image/format%2Cwebp" alt="Create a product template" />
+</Frame>
+
+**2. Assign products**
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/7703f1c4-83ef-450a-b656-efbd3a5c1ed6.png?x-oss-process=image/format%2Cwebp" alt="Assign other products to the new template" />
+</Frame>
+
+</Accordion>
+
+<Accordion title="Q: If I change my theme template, do I need to reconnect my store?">
+
+A: Yes. Go to the **Stores** page in CustoMeow, click **Reconnect**, and complete the process again.
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261022/495aff1e-b6ef-4c76-ba50-53370a85e8fe.png?x-oss-process=image/format%2Cwebp" alt="Reconnect action for an existing store" />
+</Frame>
+
+</Accordion>
+
+</AccordionGroup>
+
+## 2. Cross-border e-commerce platforms (TikTok Shop, AliExpress, and Etsy)
+
+For Etsy, see the connection guide below.
+
+[View the Etsy connection guide](https://customeow.io/changelog/etsy-customization-now-fully-launched)
+
+Guides for the other platforms are coming soon.
+
+## 3. WooCommerce
+
+Guide coming soon.
+
+## 4. API
+
+CustoMeow provides API documentation for developers.
+
+[View the API documentation](https://custom-data.customeow.io/en/api-reference#api-server)
+
+## Further Reading
+
+### Getting Started
+
+- [Beginner Guide: Create Your First Customization Feature Step by Step](/getting-started/first-feature)
+- [How to Integrate a Customization Feature into a Product Landing Page (Product Detail Page)](/getting-started/product-integration)
+
+### Advanced Features
+
+- [Templates in CustoMeow](/getting-started/templates)
+- [Use Component Conditions to Control Whether Components Are Shown or Hidden](/getting-started/conditions)
+- [What Can Workflow Do?](/getting-started/workflow)
+
+### Add-on Pricing and Upselling
+
+- [What Is an Add-on Price Product?](/getting-started/add-on-price)
+- [What Is an Upsell Product?](/getting-started/upsells)
+- [Cart Binding for Add-Price and Upsell Products](/getting-started/cart-binding)

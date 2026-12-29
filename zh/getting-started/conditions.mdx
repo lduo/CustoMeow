@@ -1,0 +1,191 @@
+---
+title: "使用组件的条件判断实现组件的显示隐藏控制"
+sidebarTitle: "组件显示条件"
+description: "学习使用定制喵条件逻辑控制组件显示与隐藏，按用户选择切换传图或刻字，设置判断值与 OR 组合条件，搭建灵活的商品定制流程。"
+icon: "list-filter"
+---
+
+import { ZoomableImage } from "/snippets/zoomable-image.jsx";
+
+## 原理
+
+该功能原理是通过组件的值去控制其他组件的显示隐藏。
+
+当被控制的组件隐藏时，被控制组件的值不会进行任何输出。
+
+条件逻辑并不是某一个组件，而是组件的配置项，组件配置页面下滑即可查看
+
+下面我们使用选择菜单作为「控制组件」，传图组件和文字组件作为「被控制组件」来演示操作方法。
+
+**目标：用户可通过选择菜单选择传图还是刻字**
+
+## 演示操作
+
+<Steps>
+
+<Step title="添加控制组件和被控制组件">
+
+添加「控制组件」（菜单选项）以及「被控制组件」（传图组件+刻字组件）
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/cc7ca411-4b1a-496e-8d7c-a6572f22fd85.png?x-oss-process=image/format%2Cwebp" alt="添加菜单和两个输入项" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="添加菜单选项值">
+
+给菜单选择组件添加选项值，分别是“Custom Photo” 和“Custom Text”
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/4b187ee0-8d81-40de-9532-a6d48521ece2.png?x-oss-process=image/format%2Cwebp" alt="填写菜单选项值" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="为刻字组件添加条件逻辑">
+
+为刻字组件添加上条件逻辑
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/6ff9f52c-8818-4a49-85c6-e9ae1020a992.png?x-oss-process=image/format%2Cwebp" alt="打开刻字条件" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="添加条件">
+
+添加条件
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/d45e1f36-f1cd-4767-8037-36fb180b5401.png?x-oss-process=image/format%2Cwebp" alt="新增条件" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="选择用于判断的组件">
+
+选择「菜单选择」组件为判断条件
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/db05ee3f-158e-46a0-a0c1-cf2f62fd985c.png?x-oss-process=image/format%2Cwebp" alt="选择菜单作为判断来源" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="选择值类型">
+
+选择「菜单选择」组件的值类型
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/a963054a-4536-4afa-8af2-aa67d21e3ca3.png?x-oss-process=image/format%2Cwebp" alt="选择值类型" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="选择判断运算类型">
+
+选择判断运算类型
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/b3b62f62-fdee-42a5-b1e5-29f8b04d87b1.png?x-oss-process=image/format%2Cwebp" alt="选择比较运算" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="填写用于判断的值">
+
+输出「菜单选择」组件的值，我们的目的是当用户选择「Custom Text」的时候显示刻字组件，因此在这里输入Custom Text。
+
+<Warning>
+**注意：这里一定要与在「菜单选择」组件中输入的值一模一样，包括大小写**
+</Warning>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/ead44d05-8234-4cf1-b496-8699680c5c21.png?x-oss-process=image/format%2Cwebp" alt="填写 Custom Text" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="保存条件">
+
+输入好后点击Done，可以看到刻字组件已经配置好了条件判断
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/935a72aa-6966-4c6e-a3f3-164b68468d24.png?x-oss-process=image/format%2Cwebp" alt="确认保存" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="为传图组件配置条件">
+
+同样为传图组件配置上条件判断
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/010c63b6-2df3-49e5-95fb-64eb25f5d736.png?x-oss-process=image/format%2Cwebp" alt="设置传图条件" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+<Step title="预览效果">
+
+都设置好后，我们点击预览看看效果
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/a57f0800-feb0-4e42-81cc-a06e6bed3fef.gif?x-oss-process=image/format%2Cwebp" alt="切换菜单验证显示结果" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+</Step>
+
+</Steps>
+
+## 进阶操作
+
+### 选择传图数量
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/6bb3443f-4d9b-4b3c-b3fb-5e97e125ad8f.gif?x-oss-process=image/format%2Cwebp" alt="选择照片数量" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/86ce506a-6e25-4a0c-a6c1-abb790ecae46.png?x-oss-process=image/format%2Cwebp" alt="检查对应数量的传图框" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+### 选择刻字数量
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/ce4e99d3-d48b-44dc-9b6e-ed1a5b9a8fe6.gif?x-oss-process=image/format%2Cwebp" alt="选择刻字数量" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+<Frame>
+<ZoomableImage src="https://assets.staticmeow.com/customeow/static/open-component-cover/20261023/d7e6a4ea-9381-4aa3-8cb7-7f57d6aed11e.png?x-oss-process=image/format%2Cwebp" alt="检查姓名输入框数量" zoomLabel="放大图片" closeLabel="关闭图片" />
+</Frame>
+
+#### 详解：
+
+以Name 3为例子，当消费者选了3个名字或4个名字的时候，Name 3都需要展示出来，因此需要添加两个条件（当菜单选择组件=3；当菜单选择组件=4），并且这两个条件是或(or)而不是且(and)。
+
+Name 1则无需设置，因为无论消费者选择哪一个，Name 1都会显示
+
+Name2需要3个条件（当菜单选择组件=2；当菜单选择组件=3；当菜单选择组件=4）
+
+Name4需要1个条件（当菜单选择组件=4）
+
+## 拓展阅读
+
+### 新手入门
+
+- [连接店铺](/zh/getting-started/connect-store)
+- [新手向：跟着教程创建你的第一个定制功能](/zh/getting-started/first-feature)
+- [如何让「定制功能」集成到产品落地页？（产品详情页）](/zh/getting-started/product-integration)
+
+### 进阶功能
+
+- [定制喵中的「模板」](/zh/getting-started/templates)
+- [工作流-WorkFlow能干什么](/zh/getting-started/workflow)
+
+### 加价与追销
+
+- [什么是追销产品？](/zh/getting-started/upsells)
+- [什么是加价产品？](/zh/getting-started/add-on-price)
+- [关于加价产品和追销产品以及其在购物车绑定方法](/zh/getting-started/cart-binding)

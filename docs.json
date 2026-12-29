@@ -1,0 +1,143 @@
+{
+  "$schema": "https://www.mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "CustoMeow",
+  "description": "Set up product personalization, previews, print files, add-ons, and upsells with CustoMeow.",
+  "colors": {
+    "primary": "#6345C8",
+    "light": "#B7A6FF",
+    "dark": "#5234B2"
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "favicon": {
+    "light": "/favicon.svg",
+    "dark": "/favicon-dark.svg"
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "en",
+        "default": true,
+        "tabs": [
+          {
+            "tab": "Getting started",
+            "groups": [
+              {
+                "group": "First steps",
+                "pages": [
+                  "index",
+                  "getting-started/connect-store",
+                  "getting-started/customization-button",
+                  "getting-started/first-feature",
+                  "getting-started/product-integration"
+                ]
+              },
+              {
+                "group": "Design and interactions",
+                "pages": [
+                  "getting-started/templates",
+                  "getting-started/workflow",
+                  "getting-started/conditions"
+                ]
+              },
+              {
+                "group": "Add-ons and upsells",
+                "pages": [
+                  "getting-started/add-on-price",
+                  "getting-started/upsells",
+                  "getting-started/cart-binding"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "zh",
+        "navbar": {
+          "links": [
+            {
+              "label": "联系客服",
+              "href": "mailto:support@customeow.io",
+              "icon": "mail"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "CustoMeow",
+            "href": "https://customeow.io/zh-cn/"
+          }
+        },
+        "tabs": [
+          {
+            "tab": "新手必看",
+            "groups": [
+              {
+                "group": "开始使用",
+                "pages": [
+                  "zh/index",
+                  "zh/getting-started/connect-store",
+                  "zh/getting-started/customization-button",
+                  "zh/getting-started/first-feature",
+                  "zh/getting-started/product-integration"
+                ]
+              },
+              {
+                "group": "设计与交互",
+                "pages": [
+                  "zh/getting-started/templates",
+                  "zh/getting-started/workflow",
+                  "zh/getting-started/conditions"
+                ]
+              },
+              {
+                "group": "加价与追销",
+                "pages": [
+                  "zh/getting-started/add-on-price",
+                  "zh/getting-started/upsells",
+                  "zh/getting-started/cart-binding"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://customeow.io/"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@customeow.io",
+        "icon": "mail"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "CustoMeow",
+      "href": "https://customeow.io/"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "seo": {
+    "indexing": "navigable"
+  }
+}
